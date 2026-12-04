@@ -19,22 +19,6 @@
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    Q[Arrival Trace / Queue] --> S[Scheduler<br/>Continuous Batching<br/>Admission Quota + Instant Page Release]
-    S --> P[PagePool<br/>16-token Pages<br/>On-Demand Alloc & In-Place Reuse]
-    S -->|Prefill| HF[Qwen2 Prefill<br/>HF SDPA -> Paged K/V]
-    S -->|Decode Step| G[DecodeBucket<br/>Power-of-Two CUDA Graphs<br/>1 Pinned H2D Pack + Out-of-Pool Scratch Page]
-    G --> W[_write_kv_paged<br/>1 Fused Triton Kernel / Layer<br/>Race-Free Scratch Masking]
-    W --> A{Attention Backend}
-    A -->|triton-flash v3| K1[GQA Tensor-Core Split-K<br/>Stage 1: tl.dot + exp2 Softmax<br/>Stage 2: Valid-Split LSE Reduce]
-    A -->|flashinfer| K2[FlashInfer 0.6.6<br/>FA2 Graph Wrapper]
-    K1 --> O[o_proj + MLP + lm_head + argmax<br/>Captured in Single Graph Replay]
-    K2 --> O
-```
-
-### Core Engineering Components
-
 1. **Triton v3 GQA Tensor-Core + Split-K Paged Attention** ([`kernels/paged_decode.py`](kernels/paged_decode.py))
    - **Kernel progression**: `v1` (`1 CTA / Q-head`, 1 page/tile) → `v2` (4-page wide tile) → **`v3` (`triton-flash`)** where each CTA cooperatively processes all `G = 7` query heads sharing one KV head (eliminating 7× redundant KV HBM loads), uses SM80 Tensor Core `tl.dot` + base-2 online softmax (`tl.math.exp2`), and partitions long sequences across SMs via Split-K + Stage-2 log-sum-exp reduction.
    - **IEEE-754 `0.0 * NaN` Guard**: Stage-2 reduction explicitly masks `MID_O` loads with `valid_split = s_mask & (lse > -inf)` so stale `NaN` values in uninitialized `torch.empty` buffers for empty splits can never propagate (`0.0 * NaN == NaN`), backed by a dedicated NaN-poison regression test (`test_7b_splitk_poison_and_static_output`).
