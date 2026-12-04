@@ -1,0 +1,29 @@
+{
+  "model": ".setup/qwen-7b",
+  "model_dimensions": {
+    "layers": 28,
+    "hq": 28,
+    "hk": 4,
+    "dim": 128
+  },
+  "default_revision": null,
+  "code_revision": "988c1ae3c33856e025e217c6c5170439a4da8056",
+  "driver": "580.119.02",
+  "python": "3.12.13",
+  "torch_cuda": "13.0",
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "versions": {
+    "torch": "2.12.1+cu130",
+    "transformers": "4.51.3",
+    "triton": "3.7.1",
+    "flashinfer-python": "0.6.6"
+  },
+  "source": ".setup/qwen-7b",
+  "dtype": "torch.bfloat16",
+  "seed": 2026,
+  "batch": 8,
+  "max_length": 19200,
+  "rounds": 5,
+  "fixed_output_lengths": true,
+  "pool_gib": 8.25
+}

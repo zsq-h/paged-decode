@@ -1,0 +1,4 @@
+# Install CUDA-matched PyTorch and Triton from the host environment first.
+# Optional: flashinfer-python (for FlashInfer baseline), matplotlib (for plotting).
+transformers==4.51.3
+pytest==8.4.2

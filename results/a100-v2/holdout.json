@@ -1,0 +1,1868 @@
+{
+  "environment": {
+    "model": null,
+    "model_dimensions": null,
+    "default_revision": null,
+    "code_revision": "988c1ae3c33856e025e217c6c5170439a4da8056",
+    "driver": "580.119.02",
+    "python": "3.12.13",
+    "torch_cuda": "13.0",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "versions": {
+      "torch": "2.12.1+cu130",
+      "transformers": "4.51.3",
+      "triton": "3.7.1",
+      "flashinfer-python": "0.6.6"
+    }
+  },
+  "limits": {
+    "max_abs": 0.008277416229248047,
+    "relative_l2": 0.00559816462919116,
+    "source": "FlashInfer BF16 vs logical FP32, TF32 off, normal unit-scale inputs",
+    "rule": "twice calibration maximum, floors 1/128 absolute and 1/256 per-request relative L2",
+    "seeds": [
+      211,
+      223,
+      227,
+      229
+    ]
+  },
+  "runs": [
+    {
+      "seed": 3310,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.004106402397155762,
+      "relative_l2": 0.00270807440392673,
+      "passed": true
+    },
+    {
+      "seed": 3310,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton",
+      "max_abs": 0.0037060976028442383,
+      "relative_l2": 0.001772289164364338,
+      "passed": true
+    },
+    {
+      "seed": 3310,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0037060976028442383,
+      "relative_l2": 0.001772289164364338,
+      "passed": true
+    },
+    {
+      "seed": 3310,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.004106402397155762,
+      "relative_l2": 0.0020705717615783215,
+      "passed": true
+    },
+    {
+      "seed": 3310,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.004106402397155762,
+      "relative_l2": 0.0020705717615783215,
+      "passed": true
+    },
+    {
+      "seed": 3310,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.004106402397155762,
+      "relative_l2": 0.0020705717615783215,
+      "passed": true
+    },
+    {
+      "seed": 3311,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.0019428133964538574,
+      "relative_l2": 0.002860822482034564,
+      "passed": true
+    },
+    {
+      "seed": 3311,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton",
+      "max_abs": 0.0019428133964538574,
+      "relative_l2": 0.0017728448146954179,
+      "passed": true
+    },
+    {
+      "seed": 3311,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0019428133964538574,
+      "relative_l2": 0.0017728448146954179,
+      "passed": true
+    },
+    {
+      "seed": 3311,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.002156853675842285,
+      "relative_l2": 0.0021502983290702105,
+      "passed": true
+    },
+    {
+      "seed": 3311,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.002156853675842285,
+      "relative_l2": 0.00218728999607265,
+      "passed": true
+    },
+    {
+      "seed": 3311,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.002156853675842285,
+      "relative_l2": 0.002212704159319401,
+      "passed": true
+    },
+    {
+      "seed": 3312,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.007591724395751953,
+      "relative_l2": 0.0028470440302044153,
+      "passed": true
+    },
+    {
+      "seed": 3312,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton",
+      "max_abs": 0.007591724395751953,
+      "relative_l2": 0.0017340456834062934,
+      "passed": true
+    },
+    {
+      "seed": 3312,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.007591724395751953,
+      "relative_l2": 0.0017340456834062934,
+      "passed": true
+    },
+    {
+      "seed": 3312,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.007591724395751953,
+      "relative_l2": 0.002205305267125368,
+      "passed": true
+    },
+    {
+      "seed": 3312,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.007591724395751953,
+      "relative_l2": 0.002160887001082301,
+      "passed": true
+    },
+    {
+      "seed": 3312,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.007591724395751953,
+      "relative_l2": 0.002161870477721095,
+      "passed": true
+    },
+    {
+      "seed": 3370,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.004473686218261719,
+      "relative_l2": 0.002564175520092249,
+      "passed": true
+    },
+    {
+      "seed": 3370,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton",
+      "max_abs": 0.0038535594940185547,
+      "relative_l2": 0.0017532765632495284,
+      "passed": true
+    },
+    {
+      "seed": 3370,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0038535594940185547,
+      "relative_l2": 0.0017532765632495284,
+      "passed": true
+    },
+    {
+      "seed": 3370,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.004473686218261719,
+      "relative_l2": 0.0021351755131036043,
+      "passed": true
+    },
+    {
+      "seed": 3370,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.004473686218261719,
+      "relative_l2": 0.0021351755131036043,
+      "passed": true
+    },
+    {
+      "seed": 3370,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.004473686218261719,
+      "relative_l2": 0.0021351755131036043,
+      "passed": true
+    },
+    {
+      "seed": 3371,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.002054929733276367,
+      "relative_l2": 0.0027774330228567123,
+      "passed": true
+    },
+    {
+      "seed": 3371,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton",
+      "max_abs": 0.0019347071647644043,
+      "relative_l2": 0.0017006996786221862,
+      "passed": true
+    },
+    {
+      "seed": 3371,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0019347071647644043,
+      "relative_l2": 0.0017006996786221862,
+      "passed": true
+    },
+    {
+      "seed": 3371,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.0019347071647644043,
+      "relative_l2": 0.0021321873646229506,
+      "passed": true
+    },
+    {
+      "seed": 3371,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.0019347071647644043,
+      "relative_l2": 0.0021762540563941,
+      "passed": true
+    },
+    {
+      "seed": 3371,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.0019347071647644043,
+      "relative_l2": 0.002194406697526574,
+      "passed": true
+    },
+    {
+      "seed": 3372,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.007614850997924805,
+      "relative_l2": 0.0027574594132602215,
+      "passed": true
+    },
+    {
+      "seed": 3372,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton",
+      "max_abs": 0.007614850997924805,
+      "relative_l2": 0.0017201126320287585,
+      "passed": true
+    },
+    {
+      "seed": 3372,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.007614850997924805,
+      "relative_l2": 0.0017201126320287585,
+      "passed": true
+    },
+    {
+      "seed": 3372,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.007614850997924805,
+      "relative_l2": 0.002186365192756057,
+      "passed": true
+    },
+    {
+      "seed": 3372,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.007614850997924805,
+      "relative_l2": 0.0021574043203145266,
+      "passed": true
+    },
+    {
+      "seed": 3372,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.007614850997924805,
+      "relative_l2": 0.0021779905073344707,
+      "passed": true
+    },
+    {
+      "seed": 3470,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.0037779808044433594,
+      "relative_l2": 0.0028332697693258524,
+      "passed": true
+    },
+    {
+      "seed": 3470,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton",
+      "max_abs": 0.0037779808044433594,
+      "relative_l2": 0.0017138846451416612,
+      "passed": true
+    },
+    {
+      "seed": 3470,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0037779808044433594,
+      "relative_l2": 0.0017138846451416612,
+      "passed": true
+    },
+    {
+      "seed": 3470,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.004043459892272949,
+      "relative_l2": 0.002060125581920147,
+      "passed": true
+    },
+    {
+      "seed": 3470,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.004043459892272949,
+      "relative_l2": 0.002060125581920147,
+      "passed": true
+    },
+    {
+      "seed": 3470,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.004043459892272949,
+      "relative_l2": 0.002060125581920147,
+      "passed": true
+    },
+    {
+      "seed": 3471,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.0023578405380249023,
+      "relative_l2": 0.0027273932937532663,
+      "passed": true
+    },
+    {
+      "seed": 3471,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton",
+      "max_abs": 0.0016069412231445312,
+      "relative_l2": 0.0017032069154083729,
+      "passed": true
+    },
+    {
+      "seed": 3471,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0016069412231445312,
+      "relative_l2": 0.0017032069154083729,
+      "passed": true
+    },
+    {
+      "seed": 3471,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.0023436546325683594,
+      "relative_l2": 0.0022254157811403275,
+      "passed": true
+    },
+    {
+      "seed": 3471,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.0023436546325683594,
+      "relative_l2": 0.0022384896874427795,
+      "passed": true
+    },
+    {
+      "seed": 3471,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.0023436546325683594,
+      "relative_l2": 0.00222172774374485,
+      "passed": true
+    },
+    {
+      "seed": 3472,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.0081024169921875,
+      "relative_l2": 0.0028160754591226578,
+      "passed": true
+    },
+    {
+      "seed": 3472,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton",
+      "max_abs": 0.0075225830078125,
+      "relative_l2": 0.0017401984659954906,
+      "passed": true
+    },
+    {
+      "seed": 3472,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0075225830078125,
+      "relative_l2": 0.0017401984659954906,
+      "passed": true
+    },
+    {
+      "seed": 3472,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.0075225830078125,
+      "relative_l2": 0.002211257815361023,
+      "passed": true
+    },
+    {
+      "seed": 3472,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.0075225830078125,
+      "relative_l2": 0.0021748968865722418,
+      "passed": true
+    },
+    {
+      "seed": 3472,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.0075225830078125,
+      "relative_l2": 0.002216097665950656,
+      "passed": true
+    },
+    {
+      "seed": 3490,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.0041130781173706055,
+      "relative_l2": 0.0025930232368409634,
+      "passed": true
+    },
+    {
+      "seed": 3490,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton",
+      "max_abs": 0.0036994218826293945,
+      "relative_l2": 0.001756851328536868,
+      "passed": true
+    },
+    {
+      "seed": 3490,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0036994218826293945,
+      "relative_l2": 0.001756851328536868,
+      "passed": true
+    },
+    {
+      "seed": 3490,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.005075812339782715,
+      "relative_l2": 0.002110928064212203,
+      "passed": true
+    },
+    {
+      "seed": 3490,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.005075812339782715,
+      "relative_l2": 0.002110928064212203,
+      "passed": true
+    },
+    {
+      "seed": 3490,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.005075812339782715,
+      "relative_l2": 0.002110928064212203,
+      "passed": true
+    },
+    {
+      "seed": 3491,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.001938164234161377,
+      "relative_l2": 0.0027848409954458475,
+      "passed": true
+    },
+    {
+      "seed": 3491,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton",
+      "max_abs": 0.001938164234161377,
+      "relative_l2": 0.001711604418233037,
+      "passed": true
+    },
+    {
+      "seed": 3491,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.001938164234161377,
+      "relative_l2": 0.001711604418233037,
+      "passed": true
+    },
+    {
+      "seed": 3491,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.001968085765838623,
+      "relative_l2": 0.0021433366928249598,
+      "passed": true
+    },
+    {
+      "seed": 3491,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.001968085765838623,
+      "relative_l2": 0.0021758112125098705,
+      "passed": true
+    },
+    {
+      "seed": 3491,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.001968085765838623,
+      "relative_l2": 0.0022100138012319803,
+      "passed": true
+    },
+    {
+      "seed": 3492,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.0072290897369384766,
+      "relative_l2": 0.0028297314420342445,
+      "passed": true
+    },
+    {
+      "seed": 3492,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton",
+      "max_abs": 0.0072290897369384766,
+      "relative_l2": 0.001774911186657846,
+      "passed": true
+    },
+    {
+      "seed": 3492,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0072290897369384766,
+      "relative_l2": 0.001774911186657846,
+      "passed": true
+    },
+    {
+      "seed": 3492,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.0072290897369384766,
+      "relative_l2": 0.0021596055012196302,
+      "passed": true
+    },
+    {
+      "seed": 3492,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.0072290897369384766,
+      "relative_l2": 0.002168231178075075,
+      "passed": true
+    },
+    {
+      "seed": 3492,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.0072290897369384766,
+      "relative_l2": 0.0022254602517932653,
+      "passed": true
+    },
+    {
+      "seed": 3530,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.0036115646362304688,
+      "relative_l2": 0.0026235743425786495,
+      "passed": true
+    },
+    {
+      "seed": 3530,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton",
+      "max_abs": 0.0036115646362304688,
+      "relative_l2": 0.0017462061950936913,
+      "passed": true
+    },
+    {
+      "seed": 3530,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0036115646362304688,
+      "relative_l2": 0.0017462061950936913,
+      "passed": true
+    },
+    {
+      "seed": 3530,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.004725337028503418,
+      "relative_l2": 0.002067903056740761,
+      "passed": true
+    },
+    {
+      "seed": 3530,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.004725337028503418,
+      "relative_l2": 0.0020934634376317263,
+      "passed": true
+    },
+    {
+      "seed": 3530,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.004725337028503418,
+      "relative_l2": 0.0020934634376317263,
+      "passed": true
+    },
+    {
+      "seed": 3531,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.0018038749694824219,
+      "relative_l2": 0.002743474906310439,
+      "passed": true
+    },
+    {
+      "seed": 3531,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton",
+      "max_abs": 0.0018038749694824219,
+      "relative_l2": 0.0016973455203697085,
+      "passed": true
+    },
+    {
+      "seed": 3531,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0018038749694824219,
+      "relative_l2": 0.0016973455203697085,
+      "passed": true
+    },
+    {
+      "seed": 3531,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.0018038749694824219,
+      "relative_l2": 0.0021469343919306993,
+      "passed": true
+    },
+    {
+      "seed": 3531,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.0018038749694824219,
+      "relative_l2": 0.0021364635322242975,
+      "passed": true
+    },
+    {
+      "seed": 3531,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.0018038749694824219,
+      "relative_l2": 0.0021910108625888824,
+      "passed": true
+    },
+    {
+      "seed": 3532,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.007773637771606445,
+      "relative_l2": 0.0027525778859853745,
+      "passed": true
+    },
+    {
+      "seed": 3532,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton",
+      "max_abs": 0.007773637771606445,
+      "relative_l2": 0.0017485691932961345,
+      "passed": true
+    },
+    {
+      "seed": 3532,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.007773637771606445,
+      "relative_l2": 0.0017485691932961345,
+      "passed": true
+    },
+    {
+      "seed": 3532,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.007773637771606445,
+      "relative_l2": 0.002161949872970581,
+      "passed": true
+    },
+    {
+      "seed": 3532,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.007773637771606445,
+      "relative_l2": 0.0021690193098038435,
+      "passed": true
+    },
+    {
+      "seed": 3532,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.007773637771606445,
+      "relative_l2": 0.0021685506217181683,
+      "passed": true
+    },
+    {
+      "seed": 3590,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.003966689109802246,
+      "relative_l2": 0.0027236081659793854,
+      "passed": true
+    },
+    {
+      "seed": 3590,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton",
+      "max_abs": 0.003845810890197754,
+      "relative_l2": 0.0017266400391235948,
+      "passed": true
+    },
+    {
+      "seed": 3590,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.003845810890197754,
+      "relative_l2": 0.0017266400391235948,
+      "passed": true
+    },
+    {
+      "seed": 3590,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.004403114318847656,
+      "relative_l2": 0.00206154678016901,
+      "passed": true
+    },
+    {
+      "seed": 3590,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.004403114318847656,
+      "relative_l2": 0.0020654327236115932,
+      "passed": true
+    },
+    {
+      "seed": 3590,
+      "lengths": [
+        1,
+        15,
+        16,
+        17,
+        31,
+        32,
+        33,
+        129
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.004403114318847656,
+      "relative_l2": 0.0020654327236115932,
+      "passed": true
+    },
+    {
+      "seed": 3591,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.0021969079971313477,
+      "relative_l2": 0.0026799910701811314,
+      "passed": true
+    },
+    {
+      "seed": 3591,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton",
+      "max_abs": 0.0018329620361328125,
+      "relative_l2": 0.0016908567631617188,
+      "passed": true
+    },
+    {
+      "seed": 3591,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.0018329620361328125,
+      "relative_l2": 0.0016908567631617188,
+      "passed": true
+    },
+    {
+      "seed": 3591,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.0020732879638671875,
+      "relative_l2": 0.002144785597920418,
+      "passed": true
+    },
+    {
+      "seed": 3591,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.0020732879638671875,
+      "relative_l2": 0.0021295384503901005,
+      "passed": true
+    },
+    {
+      "seed": 3591,
+      "lengths": [
+        64,
+        127,
+        128,
+        511,
+        512,
+        1024,
+        2016,
+        2048
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.0020732879638671875,
+      "relative_l2": 0.0021277854684740305,
+      "passed": true
+    },
+    {
+      "seed": 3592,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "flashinfer",
+      "max_abs": 0.006676197052001953,
+      "relative_l2": 0.0028484228532761335,
+      "passed": true
+    },
+    {
+      "seed": 3592,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton",
+      "max_abs": 0.006676197052001953,
+      "relative_l2": 0.0017319034086540341,
+      "passed": true
+    },
+    {
+      "seed": 3592,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-wide",
+      "max_abs": 0.006676197052001953,
+      "relative_l2": 0.0017319034086540341,
+      "passed": true
+    },
+    {
+      "seed": 3592,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-1",
+      "max_abs": 0.006676197052001953,
+      "relative_l2": 0.0021829637698829174,
+      "passed": true
+    },
+    {
+      "seed": 3592,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-2",
+      "max_abs": 0.006676197052001953,
+      "relative_l2": 0.0021787493024021387,
+      "passed": true
+    },
+    {
+      "seed": 3592,
+      "lengths": [
+        2,
+        63,
+        65,
+        255,
+        513,
+        1023,
+        1025,
+        2047
+      ],
+      "backend": "triton-flash-4",
+      "max_abs": 0.006676197052001953,
+      "relative_l2": 0.0022023296914994717,
+      "passed": true
+    }
+  ]
+}

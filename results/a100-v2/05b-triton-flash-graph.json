@@ -1,0 +1,62 @@
+{
+  "environment": {
+    "model": ".setup/pinned-qwen",
+    "model_dimensions": {
+      "layers": 24,
+      "hq": 14,
+      "hk": 2,
+      "dim": 64
+    },
+    "default_revision": null,
+    "code_revision": "988c1ae3c33856e025e217c6c5170439a4da8056",
+    "driver": "580.119.02",
+    "python": "3.12.13",
+    "torch_cuda": "13.0",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "versions": {
+      "torch": "2.12.1+cu130",
+      "transformers": "4.51.3",
+      "triton": "3.7.1",
+      "flashinfer-python": "0.6.6"
+    }
+  },
+  "backend": "triton-flash",
+  "cuda_graph": true,
+  "dtype": "torch.bfloat16",
+  "seed": 2026,
+  "batch": 8,
+  "prompt": 2016,
+  "steps": 32,
+  "runs": [
+    {
+      "round": 1,
+      "prepare_ms": 168.92462968826294,
+      "decode_ms": 139.2948031425476,
+      "tokens_per_s": 1837.8287934979305
+    },
+    {
+      "round": 2,
+      "prepare_ms": 168.93557272851467,
+      "decode_ms": 138.95369693636894,
+      "tokens_per_s": 1842.3403309465748
+    },
+    {
+      "round": 3,
+      "prepare_ms": 167.2179102897644,
+      "decode_ms": 141.881400719285,
+      "tokens_per_s": 1804.3238839071005
+    },
+    {
+      "round": 4,
+      "prepare_ms": 167.16629639267921,
+      "decode_ms": 140.4840238392353,
+      "tokens_per_s": 1822.2712661829567
+    },
+    {
+      "round": 5,
+      "prepare_ms": 166.4005182683468,
+      "decode_ms": 139.73660953342915,
+      "tokens_per_s": 1832.0181150434826
+    }
+  ]
+}

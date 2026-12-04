@@ -1,0 +1,12 @@
+{
+  "max_abs": 0.008277416229248047,
+  "relative_l2": 0.00559816462919116,
+  "source": "FlashInfer BF16 vs logical FP32, TF32 off, normal unit-scale inputs",
+  "rule": "twice calibration maximum, floors 1/128 absolute and 1/256 per-request relative L2",
+  "seeds": [
+    211,
+    223,
+    227,
+    229
+  ]
+}

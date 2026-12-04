@@ -1,0 +1,13 @@
+{
+  "steps": 4,
+  "counts": {
+    "graph_launch": 0,
+    "host_kernel_launch": 4208,
+    "gpu_kernel_events": 4208
+  },
+  "per_step": {
+    "graph_launch": 0.0,
+    "host_kernel_launch": 1052.0,
+    "gpu_kernel_events": 1052.0
+  }
+}

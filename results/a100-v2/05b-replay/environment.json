@@ -1,0 +1,29 @@
+{
+  "model": ".setup/pinned-qwen",
+  "model_dimensions": {
+    "layers": 24,
+    "hq": 14,
+    "hk": 2,
+    "dim": 64
+  },
+  "default_revision": null,
+  "code_revision": "988c1ae3c33856e025e217c6c5170439a4da8056",
+  "driver": "580.119.02",
+  "python": "3.12.13",
+  "torch_cuda": "13.0",
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "versions": {
+    "torch": "2.12.1+cu130",
+    "transformers": "4.51.3",
+    "triton": "3.7.1",
+    "flashinfer-python": "0.6.6"
+  },
+  "source": ".setup/pinned-qwen",
+  "dtype": "torch.bfloat16",
+  "seed": 2026,
+  "batch": 8,
+  "max_length": 2048,
+  "rounds": 5,
+  "fixed_output_lengths": true,
+  "pool_gib": null
+}

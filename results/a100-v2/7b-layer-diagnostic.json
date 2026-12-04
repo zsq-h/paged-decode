@@ -1,0 +1,345 @@
+{
+  "lengths": [
+    16,
+    32
+  ],
+  "source": "same logical Q/K/V on the FP32 eager-Attention trajectory; first teacher-forced decode step",
+  "layers": [
+    {
+      "layer": 0,
+      "flashinfer": {
+        "max_abs": 0.003819704055786133,
+        "relative_l2": 0.0016278668772429228
+      },
+      "triton_flash": {
+        "max_abs": 0.004639625549316406,
+        "relative_l2": 0.001653505489230156
+      },
+      "q_abs_max": 49.0
+    },
+    {
+      "layer": 1,
+      "flashinfer": {
+        "max_abs": 0.0018950700759887695,
+        "relative_l2": 0.0018193683354184031
+      },
+      "triton_flash": {
+        "max_abs": 0.002016901969909668,
+        "relative_l2": 0.0018435637466609478
+      },
+      "q_abs_max": 13.25
+    },
+    {
+      "layer": 2,
+      "flashinfer": {
+        "max_abs": 0.0029774904251098633,
+        "relative_l2": 0.0016910819103941321
+      },
+      "triton_flash": {
+        "max_abs": 0.0029774904251098633,
+        "relative_l2": 0.001761067658662796
+      },
+      "q_abs_max": 16.875
+    },
+    {
+      "layer": 3,
+      "flashinfer": {
+        "max_abs": 0.003049135208129883,
+        "relative_l2": 0.0017192700179293752
+      },
+      "triton_flash": {
+        "max_abs": 0.003049135208129883,
+        "relative_l2": 0.0017301845364272594
+      },
+      "q_abs_max": 16.25
+    },
+    {
+      "layer": 4,
+      "flashinfer": {
+        "max_abs": 0.01351308822631836,
+        "relative_l2": 0.0021079466678202152
+      },
+      "triton_flash": {
+        "max_abs": 0.01351308822631836,
+        "relative_l2": 0.002109187887981534
+      },
+      "q_abs_max": 24.375
+    },
+    {
+      "layer": 5,
+      "flashinfer": {
+        "max_abs": 0.007927894592285156,
+        "relative_l2": 0.0018219681223854423
+      },
+      "triton_flash": {
+        "max_abs": 0.007927894592285156,
+        "relative_l2": 0.001901981420814991
+      },
+      "q_abs_max": 23.75
+    },
+    {
+      "layer": 6,
+      "flashinfer": {
+        "max_abs": 0.004838705062866211,
+        "relative_l2": 0.001855760347098112
+      },
+      "triton_flash": {
+        "max_abs": 0.00404965877532959,
+        "relative_l2": 0.001892613829113543
+      },
+      "q_abs_max": 34.0
+    },
+    {
+      "layer": 7,
+      "flashinfer": {
+        "max_abs": 0.006463766098022461,
+        "relative_l2": 0.0017485740827396512
+      },
+      "triton_flash": {
+        "max_abs": 0.006463766098022461,
+        "relative_l2": 0.0017873835749924183
+      },
+      "q_abs_max": 18.0
+    },
+    {
+      "layer": 8,
+      "flashinfer": {
+        "max_abs": 0.010371208190917969,
+        "relative_l2": 0.0016910985577851534
+      },
+      "triton_flash": {
+        "max_abs": 0.010371208190917969,
+        "relative_l2": 0.0017698623705655336
+      },
+      "q_abs_max": 22.0
+    },
+    {
+      "layer": 9,
+      "flashinfer": {
+        "max_abs": 0.006700992584228516,
+        "relative_l2": 0.0017434261972084641
+      },
+      "triton_flash": {
+        "max_abs": 0.006700992584228516,
+        "relative_l2": 0.0017603527521714568
+      },
+      "q_abs_max": 14.625
+    },
+    {
+      "layer": 10,
+      "flashinfer": {
+        "max_abs": 0.005808830261230469,
+        "relative_l2": 0.0017808870179578662
+      },
+      "triton_flash": {
+        "max_abs": 0.005808830261230469,
+        "relative_l2": 0.0018057854613289237
+      },
+      "q_abs_max": 26.375
+    },
+    {
+      "layer": 11,
+      "flashinfer": {
+        "max_abs": 0.005700588226318359,
+        "relative_l2": 0.0018401200650259852
+      },
+      "triton_flash": {
+        "max_abs": 0.005700588226318359,
+        "relative_l2": 0.0019083262886852026
+      },
+      "q_abs_max": 33.5
+    },
+    {
+      "layer": 12,
+      "flashinfer": {
+        "max_abs": 0.0075685977935791016,
+        "relative_l2": 0.0018200053600594401
+      },
+      "triton_flash": {
+        "max_abs": 0.0075685977935791016,
+        "relative_l2": 0.0018425799207761884
+      },
+      "q_abs_max": 23.75
+    },
+    {
+      "layer": 13,
+      "flashinfer": {
+        "max_abs": 0.008571147918701172,
+        "relative_l2": 0.0018343802075833082
+      },
+      "triton_flash": {
+        "max_abs": 0.007053852081298828,
+        "relative_l2": 0.0018693957244977355
+      },
+      "q_abs_max": 24.25
+    },
+    {
+      "layer": 14,
+      "flashinfer": {
+        "max_abs": 0.006615638732910156,
+        "relative_l2": 0.0018514696275815368
+      },
+      "triton_flash": {
+        "max_abs": 0.009147167205810547,
+        "relative_l2": 0.0018589553656056523
+      },
+      "q_abs_max": 19.625
+    },
+    {
+      "layer": 15,
+      "flashinfer": {
+        "max_abs": 0.003988862037658691,
+        "relative_l2": 0.001778989564627409
+      },
+      "triton_flash": {
+        "max_abs": 0.004074692726135254,
+        "relative_l2": 0.0017710452666506171
+      },
+      "q_abs_max": 24.5
+    },
+    {
+      "layer": 16,
+      "flashinfer": {
+        "max_abs": 0.006091117858886719,
+        "relative_l2": 0.0018203242216259241
+      },
+      "triton_flash": {
+        "max_abs": 0.006091117858886719,
+        "relative_l2": 0.0018819766119122505
+      },
+      "q_abs_max": 14.625
+    },
+    {
+      "layer": 17,
+      "flashinfer": {
+        "max_abs": 0.006998300552368164,
+        "relative_l2": 0.001778046484105289
+      },
+      "triton_flash": {
+        "max_abs": 0.006998300552368164,
+        "relative_l2": 0.001844877959229052
+      },
+      "q_abs_max": 16.875
+    },
+    {
+      "layer": 18,
+      "flashinfer": {
+        "max_abs": 0.0057299137115478516,
+        "relative_l2": 0.001677941414527595
+      },
+      "triton_flash": {
+        "max_abs": 0.0057299137115478516,
+        "relative_l2": 0.0017067885491997004
+      },
+      "q_abs_max": 49.75
+    },
+    {
+      "layer": 19,
+      "flashinfer": {
+        "max_abs": 0.004143714904785156,
+        "relative_l2": 0.0016001840122044086
+      },
+      "triton_flash": {
+        "max_abs": 0.004407405853271484,
+        "relative_l2": 0.0016285328892990947
+      },
+      "q_abs_max": 43.75
+    },
+    {
+      "layer": 20,
+      "flashinfer": {
+        "max_abs": 0.008430957794189453,
+        "relative_l2": 0.0019051330164074898
+      },
+      "triton_flash": {
+        "max_abs": 0.008430957794189453,
+        "relative_l2": 0.001899320399388671
+      },
+      "q_abs_max": 19.625
+    },
+    {
+      "layer": 21,
+      "flashinfer": {
+        "max_abs": 0.007735252380371094,
+        "relative_l2": 0.0017519926186650991
+      },
+      "triton_flash": {
+        "max_abs": 0.007889747619628906,
+        "relative_l2": 0.001827168744057417
+      },
+      "q_abs_max": 22.625
+    },
+    {
+      "layer": 22,
+      "flashinfer": {
+        "max_abs": 0.007755756378173828,
+        "relative_l2": 0.0017567669274285436
+      },
+      "triton_flash": {
+        "max_abs": 0.009022235870361328,
+        "relative_l2": 0.0017630992224439979
+      },
+      "q_abs_max": 15.9375
+    },
+    {
+      "layer": 23,
+      "flashinfer": {
+        "max_abs": 0.015422344207763672,
+        "relative_l2": 0.0017702612094581127
+      },
+      "triton_flash": {
+        "max_abs": 0.015422344207763672,
+        "relative_l2": 0.0018423020374029875
+      },
+      "q_abs_max": 14.0
+    },
+    {
+      "layer": 24,
+      "flashinfer": {
+        "max_abs": 0.014341354370117188,
+        "relative_l2": 0.001837119460105896
+      },
+      "triton_flash": {
+        "max_abs": 0.014341354370117188,
+        "relative_l2": 0.0018928693607449532
+      },
+      "q_abs_max": 26.375
+    },
+    {
+      "layer": 25,
+      "flashinfer": {
+        "max_abs": 0.014890193939208984,
+        "relative_l2": 0.001957613741979003
+      },
+      "triton_flash": {
+        "max_abs": 0.017334461212158203,
+        "relative_l2": 0.0020246522035449743
+      },
+      "q_abs_max": 14.375
+    },
+    {
+      "layer": 26,
+      "flashinfer": {
+        "max_abs": 0.018369674682617188,
+        "relative_l2": 0.0020122271962463856
+      },
+      "triton_flash": {
+        "max_abs": 0.018369674682617188,
+        "relative_l2": 0.0022557603660970926
+      },
+      "q_abs_max": 16.0
+    },
+    {
+      "layer": 27,
+      "flashinfer": {
+        "max_abs": 6.0,
+        "relative_l2": 0.5205062627792358
+      },
+      "triton_flash": {
+        "max_abs": 0.02824115753173828,
+        "relative_l2": 0.0016827647341415286
+      },
+      "q_abs_max": 69.0
+    }
+  ]
+}
